@@ -1,0 +1,1012 @@
+﻿<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Explore ways to earn up to Â£500 towards your Vinted finds with Freecash. Select 21+ (21â€“29) during signup, complete 1â€“4 app offers, and cash out for your haul.">
+  <title>Vinted Finds Ã— Freecash | Earn up to Â£500</title>
+  <link rel="icon" href="vinted.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--teal:#007782;--green:#00ce78;--ink:#111;--muted:#596b70;--line:#e3e8ea;--chip:#e7f4f4}
+    *{box-sizing:border-box;margin:0;padding:0}
+    [hidden]{display:none!important}
+    html,body{min-height:100%;background:#f6f8f8}
+    html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+    body{color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    button,a{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid #eef1f2}
+    .nav{display:flex;align-items:center;justify-content:space-between;max-width:1440px;height:56px;margin:auto;padding:0 16px}
+    .logo{display:block;height:32px;width:auto}.partner{display:flex;align-items:center;gap:7px;color:#506063;font-size:12px;font-weight:700}.partner img{width:24px;height:24px;border-radius:6px}
+    .search-wrap{max-width:1440px;margin:auto;padding:0 16px 8px}.search{display:flex;align-items:center;height:44px;border-radius:8px;background:#eef3f3;overflow:hidden;color:#8b989c;font-size:15px}.catalogue{padding:0 12px;color:#222;font-weight:600}.search-split{height:22px;width:1px;background:#d5dee0}.search-field{padding:0 12px}
+    .chips{display:flex;gap:8px;max-width:1440px;margin:auto;padding:2px 16px 12px;overflow:auto;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chip{flex:none;padding:9px 14px;border:1.5px solid #d7dee1;border-radius:99px;background:white;color:#222;font-size:14px;font-weight:600}.chip.on{border-color:var(--teal);background:var(--chip);color:var(--teal)}
+    main{width:min(100%,560px);margin:auto;padding:14px 16px calc(120px + env(safe-area-inset-bottom,0px))}
+    .hero-card{padding:20px 18px 16px;border-radius:24px;color:white;background:radial-gradient(circle at 95% 0%,rgba(255,255,255,.26),transparent 42%),var(--teal)}
+    .brand-pair{display:flex;align-items:center;gap:10px}.brand-pair img{width:47px;height:47px;border-radius:12px}.brand-pair b{font-size:21px;color:rgba(255,255,255,.8)}
+    .eyebrow{margin-top:14px;font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#b8ffde}
+    h1{margin-top:8px;font-size:clamp(29px,8vw,40px);font-weight:800;line-height:1.02;letter-spacing:-.045em}
+    .unlock-line{margin-top:9px;font-size:15px;font-weight:600;line-height:1.4}
+    .card-stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:17px;padding:11px 4px;border-radius:16px;background:rgba(0,0,0,.16);text-align:center}.card-stats div{padding:0 4px}.card-stats div+div{border-left:1px solid rgba(255,255,255,.22)}.card-stats strong{display:block;font-size:clamp(16px,5vw,21px);font-weight:800}.card-stats span{display:block;margin-top:3px;color:rgba(255,255,255,.73);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+    .quiz{margin-top:19px}.quiz-meta{display:flex;justify-content:space-between;margin-bottom:10px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.progress{height:6px;margin-bottom:15px;border-radius:99px;background:#d7e4e4;overflow:hidden}.progress-fill{height:100%;width:33%;background:var(--teal);transition:width .25s ease}.quiz h2{font-size:clamp(24px,6vw,32px);font-weight:800;line-height:1.08;letter-spacing:-.04em}.quiz-sub{margin-top:7px;color:var(--muted);font-size:14px;line-height:1.45}.options{display:grid;gap:10px;margin-top:18px}.option{display:flex;align-items:center;justify-content:space-between;width:100%;padding:16px 18px;border:1.5px solid #d7e0e2;border-radius:18px;background:white;color:#111;text-align:left;font-weight:600}.option:hover,.option:focus-visible{border-color:var(--teal);outline:none}.option-content{display:flex;align-items:center;min-width:0}.option-text{line-height:1.3}.option-badge{display:inline-block;margin-left:7px;padding:3px 7px;border-radius:99px;background:#e7f4f4;color:var(--teal);font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}.radio{display:inline-block;width:18px;height:18px;margin-right:12px;border:2px solid #c5d0d4;border-radius:50%;vertical-align:-3px;flex:none}.arrow{font-size:22px;color:#8b989c}
+    .final-top{text-align:center}.final-top .brand-pair{justify-content:center}.final-top h2{margin-top:12px;font-size:clamp(32px,8vw,43px);font-weight:800;line-height:1.03;letter-spacing:-.05em}.final-top h2 em{color:var(--teal);font-style:normal}.final-top p{max-width:440px;margin:9px auto 0;color:var(--muted);font-size:14px;line-height:1.42}
+    .final-offer{margin-top:15px;padding:16px;border:1px solid rgba(255,255,255,.12);border-radius:22px;background:linear-gradient(115deg,#101b1d,#123d40);color:#fff;box-shadow:0 9px 24px rgba(8,40,43,.12)}.final-offer-main{display:flex;align-items:center;gap:11px}.final-offer-logo{position:relative;width:54px;height:54px;flex:0 0 54px}.final-offer-logo>img{display:block;width:46px;height:46px;border-radius:12px}.final-offer-logo span{position:absolute;right:0;bottom:0;width:24px;height:24px;border:2px solid #123d40;border-radius:8px;overflow:hidden}.final-offer-logo span img{display:block;width:100%;height:100%;object-fit:cover}.final-offer-copy{flex:1;min-width:0}.final-offer-copy span{display:block;color:#93f3d1;font-size:10px;font-weight:800;letter-spacing:.12em}.final-offer-copy strong{display:block;margin-top:3px;font-size:19px;line-height:1.1}.final-offer-copy p{margin-top:3px;color:rgba(255,255,255,.68);font-size:11px;line-height:1.3}.final-offer-amount{text-align:right;flex:none}.final-offer-amount strong{display:block;color:#91f6c5;font-size:26px;font-weight:800;letter-spacing:-.04em}.final-offer-amount span{display:block;color:rgba(255,255,255,.55);font-size:10px;font-weight:800;letter-spacing:.12em}.reserve-bar{display:flex;align-items:center;gap:7px;margin-top:13px;padding-top:11px;border-top:1px solid rgba(255,255,255,.15);font-size:12px;white-space:nowrap}.reserve-time{min-width:35px;color:#91f6c5;font-weight:800;font-variant-numeric:tabular-nums}.reserve-track{flex:1;height:6px;margin-left:5px;border-radius:99px;background:rgba(255,255,255,.17);overflow:hidden}.reserve-fill{display:block;width:100%;height:100%;background:var(--teal)}.result-echo{margin-top:9px;color:var(--muted);font-size:12px;font-weight:600;text-align:center}
+    .steps{display:grid;gap:9px;margin-top:16px}.step{display:flex;align-items:flex-start;gap:13px;padding:13px;border:1px solid var(--line);border-radius:17px;background:white}.step-number{display:grid;place-items:center;width:39px;height:39px;flex:0 0 39px;border-radius:12px;background:var(--teal);color:white;font-size:17px;font-weight:800}.step h3{font-size:16px;letter-spacing:-.02em}.step p{margin-top:3px;color:var(--muted);font-size:13px;line-height:1.4}.step-tip{display:inline-block;margin-top:7px;padding:5px 8px;border-radius:8px;background:#e3f8ed;color:#087543;font-size:12px;font-weight:800;line-height:1.25}.step-tip.warning{background:#fff3dd;color:#8a5a00}.verify{margin-top:13px;padding:15px;border-radius:17px;background:#10292c;color:white}.verify strong{color:#91f6c5;font-size:12px;text-transform:uppercase;letter-spacing:.06em}.verify p{margin-top:5px;color:rgba(255,255,255,.82);font-size:13px;line-height:1.45}
+    .final-guide{margin:20px 0 0;padding:0;color:#111;font-family:Outfit,Inter,sans-serif}.guide-badge{display:inline-flex;align-items:center;padding:6px 12px;border:1px solid rgba(0,119,130,.35);border-radius:99px;background:#e7f4f4;color:var(--teal);font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}.guide-title{margin:14px 0 13px;color:#111;font-size:28px;font-weight:800;letter-spacing:-.045em}
+      .final-guide .steps{margin-top:0;gap:11px}.final-guide .step{display:flex;align-items:flex-start;gap:12px;min-height:124px;padding:15px 14px;border:1px solid #d8e4e5;border-radius:19px;background:#fff;color:#111;box-shadow:0 5px 16px rgba(20,61,72,.05)}.step-icon-wrap{display:grid;place-items:center;width:48px;height:48px;flex:0 0 48px;border-radius:14px;background:#e7f4f4;overflow:hidden}.step-icon-wrap img{width:100%;height:100%;object-fit:cover}.step-icon-wrap svg{width:25px;height:25px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.step-copy{flex:1;min-width:0}.final-guide .step h3{font-size:18px;font-weight:700;color:#111;line-height:1.15}.final-guide .step p{margin-top:5px;color:#617379;font-size:13.5px;line-height:1.4}.final-guide .step-number{width:30px;height:30px;flex:0 0 30px;margin-left:auto;border-radius:50%;background:var(--teal);color:#fff;font-size:14px}.final-guide .step-tip{margin-top:9px;border:1px solid #b9e5d2;background:#eaf8f2;color:#087543;font-size:11px}.method-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}.method-chip{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border:1px solid #d3e0e2;border-radius:8px;background:#f6f9f9;color:#44565b;font-size:11px;font-weight:700}.method-chip img{display:block;width:13px;height:13px;object-fit:contain}
+    .featured-offer{display:flex;align-items:center;gap:12px;width:100%;margin-top:13px;padding:14px;border:1.5px solid rgba(0,119,130,.38);border-radius:18px;background:#f3f9f9;color:#111;text-align:left}.featured-offer img{width:52px;height:52px;flex:0 0 52px;border-radius:14px}.featured-offer-copy{flex:1;min-width:0}.featured-offer-copy span{display:block;color:var(--teal);font-size:10.5px;font-weight:800;letter-spacing:.08em}.featured-offer-copy strong{display:block;margin-top:3px;font-size:17px}.featured-offer-copy small{display:block;margin-top:4px;color:#64767c;font-size:12px;line-height:1.3}.featured-offer-arrow{display:grid;place-items:center;width:32px;height:32px;flex:0 0 32px;border-radius:99px;background:var(--teal);color:#fff;font-size:21px}
+    .final-guide .verify{margin-top:14px;padding:15px 16px;border:1.5px solid rgba(0,119,130,.38);border-radius:18px;background:#fff}.final-guide .verify strong{display:inline-block;padding:4px 10px;border-radius:99px;background:var(--teal);color:#fff;font-size:10.5px}.final-guide .verify p{margin-top:9px;color:#45575c;font-size:13.5px}.trust-strip{display:grid;grid-template-columns:repeat(3,1fr);margin-top:14px;padding:14px 5px;border:1px solid #dbe5e6;border-radius:16px;background:#f5f8f8;text-align:center}.trust-strip div{padding:0 5px}.trust-strip div+div{border-left:1px solid #d6e1e2}.trust-strip strong{display:block;color:#172326;font-size:18px}.trust-strip span{display:block;margin-top:3px;color:#7b8b90;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+    .community{margin-top:35px}.community h2{margin-bottom:12px;font-size:25px;font-weight:800;letter-spacing:-.04em}.comments-note{margin:-5px 0 14px;color:var(--muted);font-size:12px}.faq{padding:14px 0;border-top:1px solid var(--line)}.faq h3{font-size:15px}.faq p{margin-top:5px;color:var(--muted);font-size:13px;line-height:1.5}
+    .tt-comments { text-align:left; }
+    .tt-comments-header { display:flex; align-items:center; justify-content:space-between; margin:0 0 16px; }
+    .tt-comments-title { font-size:14px; font-weight:700; color:#111; }
+    .tt-comments-count { font-size:13px; font-weight:600; color:#9a9a9a; }
+    .tt-thread { margin-bottom:4px; }
+    .tt-msg { display:flex; gap:10px; margin-bottom:10px; }
+    .tt-msg.reply { margin-left:42px; }
+    .tt-pfp { width:36px; height:36px; border-radius:50%; flex-shrink:0; display:grid; place-items:center; font-size:13px; font-weight:800; color:#fff; }
+    .tt-msg-body { flex:1; min-width:0; }
+    .tt-user { font-size:14px; font-weight:800; color:#000; letter-spacing:-.02em; }
+    .tt-text { font-size:14px; color:#1a1a1a; line-height:1.45; margin-top:2px; }
+    .tt-proof-img { width:100%; max-width:220px; border-radius:16px; margin-top:8px; display:block; border:1px solid var(--line); }
+    .tt-meta { display:flex; align-items:center; gap:12px; margin-top:6px; }
+    .tt-time, .tt-likes { font-size:12px; color:#9a9a9a; }
+    .tt-likes { display:flex; align-items:center; gap:3px; }
+    .tt-likes svg { width:12px; height:12px; }
+    .tt-reply-toggle { font-size:13px; font-weight:700; color:var(--teal); cursor:pointer; border:none; background:none; padding:0; margin-top:6px; }
+    .tt-replies { display:none; }
+    .tt-replies.open { display:block; margin-top:10px; }
+    .tt-divider { height:1px; background:var(--line); margin:14px 0; }
+    .cta{position:fixed;z-index:30;right:18px;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:18px;width:min(calc(100% - 36px),520px);margin:auto;padding:19px;border:0;border-radius:99px;background:var(--teal);color:white;font-size:17px;font-weight:800;text-align:center;box-shadow:0 8px 24px rgba(0,119,130,.2)}
+    .age-modal{position:fixed;z-index:60;inset:0;display:grid;place-items:center;padding:20px;background:rgba(6,25,28,.68);backdrop-filter:blur(5px)}.age-modal-card{width:min(100%,390px);padding:22px;border-radius:22px;background:#fff;box-shadow:0 24px 70px rgba(0,0,0,.28);text-align:center}.age-modal-icon{display:grid;place-items:center;width:48px;height:48px;margin:0 auto;border-radius:15px;background:var(--chip);color:var(--teal);font-size:20px;font-weight:800}.age-modal h2{margin-top:13px;font-size:24px;letter-spacing:-.04em}.age-modal p{margin-top:8px;color:var(--muted);font-size:14px;line-height:1.5}.age-modal button{width:100%;margin-top:17px;padding:14px;border:0;border-radius:999px;background:var(--teal);color:#fff;font-weight:800}
+    footer{max-width:560px;margin:-100px auto 0;padding:0 16px calc(130px + env(safe-area-inset-bottom,0px));color:#87959b;font-size:11px;line-height:1.5;text-align:center}
+    @media(max-width:600px){
+      .site-header{position:relative}.site-header .nav{height:48px}.logo{height:26px}
+      .search-wrap{padding-bottom:4px}.search{height:36px;font-size:13px}.chips{padding:0 16px 8px;gap:6px}.chip{padding:6px 11px;font-size:12px}
+      main{padding-top:9px}.hero-card{padding:13px 15px;border-radius:18px}.hero-card .brand-pair img{width:29px;height:29px;border-radius:8px}.hero-card .brand-pair b{font-size:16px}.eyebrow{display:none}
+      h1{margin-top:8px;font-size:clamp(23px,6.4vw,29px);line-height:1.04}.unlock-line{margin-top:6px;font-size:13px;line-height:1.3}
+      .card-stats{margin-top:10px;padding:8px 3px;border-radius:13px}.card-stats strong{font-size:20px}.card-stats span{font-size:9px;letter-spacing:.06em}.quiz{margin-top:15px}.quiz h2{font-size:24px}.options{gap:8px;margin-top:14px}.option{padding:14px 15px;border-radius:15px;font-size:14px}
+      body.final-state .site-header,body.final-state .hero-card{display:none}body.final-state main{padding-top:12px}body.final-state .final-top .brand-pair img{width:36px;height:36px;border-radius:9px}body.final-state .final-top h2{font-size:clamp(30px,8vw,35px)}body.final-state .final-top p{font-size:13px}.final-offer{padding:14px;border-radius:19px}.final-offer-logo{width:48px;height:48px;flex-basis:48px}.final-offer-logo>img{width:42px;height:42px}.final-offer-logo span{width:21px;height:21px}.final-offer-copy strong{font-size:17px}.final-offer-amount strong{font-size:23px}
+      .step{padding:11px}.step-number{width:34px;height:34px;flex-basis:34px}.cta{padding:16px;font-size:16px}
+    }
+    @media(max-width:360px){.partner span{display:none}}
+  
+    .quiz-context{margin-top:10px;padding:11px 13px;border-radius:13px;background:#eaf4f5;border:1px solid #d2e4e6;color:#284b50;font-size:13.5px;font-weight:500;line-height:1.45}
+    .age-guide-card{margin-top:14px;padding:16px 14px;border:1.5px solid rgba(0,119,130,.35);border-radius:19px;background:#fff;box-shadow:0 6px 20px rgba(0,119,130,.06);text-align:center}
+    .age-guide-header{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:6px}
+    .age-badge{display:inline-block;padding:3px 9px;border-radius:99px;background:#ffefe5;color:#c2410c;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+    .age-guide-card h4{font-size:16.5px;font-weight:800;color:#111;letter-spacing:-.02em}
+    .age-guide-sub{color:#596b70;font-size:13px;line-height:1.4;max-width:440px;margin:4px auto 12px}
+    .age-guide-sub strong{color:var(--teal);font-weight:800}
+    .age-guide-img-wrap{position:relative;display:inline-block;max-width:270px;width:100%;margin:0 auto;border-radius:16px;overflow:hidden;border:2px solid var(--teal);box-shadow:0 8px 24px rgba(0,0,0,.15)}
+    .age-screenshot{display:block;width:100%;height:auto}
+    .age-target-highlight{position:absolute;left:3.3%;top:69.35%;width:44.7%;height:6.45%;border:2.5px solid #00ce78;border-radius:99px;box-shadow:0 0 0 3px rgba(0,206,120,.4),0 0 16px rgba(0,206,120,.7);pointer-events:none;animation:pulse-ring 1.8s infinite}
+    .highlight-pointer{position:absolute;top:-20px;left:50%;transform:translateX(-50%);background:#00ce78;color:#05241b;font-size:9.5px;font-weight:800;padding:2px 7px;border-radius:5px;letter-spacing:.06em;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+    @keyframes pulse-ring{0%{box-shadow:0 0 0 0 rgba(0,206,120,.8),0 0 12px rgba(0,206,120,.6)}70%{box-shadow:0 0 0 9px rgba(0,206,120,0),0 0 20px rgba(0,206,120,0)}100%{box-shadow:0 0 0 0 rgba(0,206,120,0)}}
+    .age-guide-callout{margin-top:11px;display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:99px;background:#e7f4f4;border:1.5px solid var(--teal);color:var(--teal);font-size:12.5px;font-weight:800}
+    .age-guide-callout strong{text-decoration:underline}
+    .highlight-step{border-color:rgba(0,119,130,.4)!important;background:linear-gradient(180deg,#fff 0%,#f5fafb 100%)!important}
+  
+    .crucial-modal{position:fixed;z-index:999;inset:0;display:grid;place-items:center;padding:16px;background:rgba(6,25,28,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);overflow-y:auto;opacity:0;pointer-events:none;transition:opacity .2s ease}
+    .crucial-modal.open{opacity:1;pointer-events:auto}
+    .crucial-modal-card{position:relative;width:min(100%,360px);max-height:calc(100vh - 32px);overflow-y:auto;padding:20px 16px 18px;border-radius:24px;background:#fff;box-shadow:0 24px 60px rgba(0,0,0,.35);text-align:center;scrollbar-width:none}
+    .crucial-modal-card::-webkit-scrollbar{display:none}
+    .modal-close-btn{position:absolute;top:12px;right:12px;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:0;background:#eef3f4;color:#4b5e62;font-size:16px;font-weight:700;cursor:pointer;transition:background .15s ease}
+    .modal-close-btn:hover{background:#d8e5e7;color:#111}
+    .crucial-badge{display:inline-block;padding:4px 10px;border-radius:99px;background:#ffefe5;color:#c2410c;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-top:2px}
+    .crucial-modal h3{margin-top:8px;font-size:20px;font-weight:800;letter-spacing:-.03em;color:#111}
+    .crucial-modal-sub{margin:6px auto 10px;font-size:13px;line-height:1.4;color:#596b70;max-width:300px}
+    .crucial-modal-sub strong{color:var(--teal);font-weight:800}
+    .modal-phone-wrap{position:relative;display:inline-block;max-width:215px;width:100%;margin:0 auto;border-radius:14px;overflow:hidden;border:2px solid var(--teal);box-shadow:0 8px 24px rgba(0,119,130,.18)}
+    .modal-phone-img{display:block;width:100%;height:auto}
+    .modal-age-highlight{position:absolute;left:3.3%;top:69.35%;width:44.7%;height:6.45%;border:2px solid #00ce78;border-radius:99px;box-shadow:0 0 0 2px rgba(0,206,120,.4),0 0 14px rgba(0,206,120,.7);pointer-events:none;animation:pulse-ring 1.8s infinite}
+    .modal-highlight-tag{position:absolute;top:-18px;left:50%;transform:translateX(-50%);background:#00ce78;color:#05241b;font-size:8.5px;font-weight:800;padding:2px 6px;border-radius:4px;letter-spacing:.06em;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+    .modal-callout{margin:10px auto 12px;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:#e7f4f4;border:1px solid var(--teal);color:var(--teal);font-size:11.5px;font-weight:800}
+    .modal-continue-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:15px 18px;border:0;border-radius:99px;background:var(--teal);color:#fff;font-size:15px;font-weight:800;letter-spacing:-.01em;box-shadow:0 6px 20px rgba(0,119,130,.25);cursor:pointer;transition:transform .1s ease,background .15s ease}
+    .modal-continue-btn:active{transform:scale(.98)}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Vinted finds"><img class="logo" src="logo.svg" alt="Vinted"><div class="partner"><span>with Freecash</span><img src="freecash.png" alt="Freecash"></div></nav>
+    <div class="search-wrap"><div class="search"><span class="catalogue">Catalogue</span><span class="search-split"></span><span class="search-field">Search for items</span></div></div>
+    <div class="chips" aria-label="Categories"><span class="chip on">All</span><span class="chip">Women</span><span class="chip">Men</span><span class="chip">Designer</span><span class="chip">Kids</span><span class="chip">Home</span></div>
+  </header>
+  <main>
+    <section class="hero-card" aria-labelledby="hero-title">
+      <div class="brand-pair"><img src="vinted.webp" alt="Vinted icon"><b>Ã—</b><img src="freecash.png" alt="Freecash icon"></div>
+      <div class="eyebrow">Vinted finds Ã— Freecash</div>
+      <h1 id="hero-title">Earn up to Â£500<br>for your next Vinted finds</h1>
+      <p class="unlock-line">Explore app offers on Freecash and put what you earn towards your Vinted wishlist.</p>
+      <div class="card-stats"><div><strong>Â£2.4M+</strong><span>Rewarded</span></div><div><strong>18K+</strong><span>Played today</span></div><div><strong>1â€“4 apps</strong><span>To unlock</span></div></div>
+    </section>
+    <section class="quiz" id="quiz" aria-live="polite">
+      <div id="quiz-screen"><div class="quiz-meta"><span id="quiz-count">Question 1 of 3</span><span id="quiz-percent">33%</span></div><div class="progress"><div class="progress-fill" id="progress-fill"></div></div><h2 id="quiz-title"></h2><p class="quiz-sub" id="quiz-sub"></p><p class="quiz-context" id="quiz-context" hidden></p><div class="options" id="options"></div></div>
+      <div id="final-screen" hidden>
+        <div class="final-top"><div class="brand-pair"><img src="vinted.webp" alt="Vinted"><b>Ã—</b><img src="freecash.png" alt="Freecash"></div><h2>Earn up to <em id="picked-hero">Â£500</em><br>towards Vinted</h2><p>Complete an eligible Freecash app offer, then use approved earnings for your Vinted finds.</p></div>
+        <div class="final-offer" aria-label="Vinted and Freecash offer details"><div class="final-offer-main"><div class="final-offer-logo"><img src="vinted.webp" alt="Vinted"><span><img src="freecash.png" alt="Freecash"></span></div><div class="final-offer-copy"><span>VINTED Ã— FREECASH</span><strong id="picked-haul-title">Your haul (Â£500)</strong><p>Select 21+ (21â€“29) Â· complete 1+ app deals</p></div><div class="final-offer-amount"><strong id="picked-amount">Â£500</strong><span>YOUR GOAL</span></div></div><div class="reserve-bar"><strong>Reserved</strong> for: <span class="reserve-time" id="reserve-time">10:00</span><span class="reserve-track"><span class="reserve-fill" id="reserve-fill"></span></span></div></div>
+        <div class="final-guide">
+          <span class="guide-badge">âœ“ <span id="picked-badge">Â£500</span> Vinted reward reserved</span>
+          <h2 class="guide-title">Unlock in 3 simple steps</h2>
+          <p class="result-echo" id="result-echo" style="margin:0 0 14px;text-align:left;font-size:14px;font-weight:700;color:var(--teal)"></p>
+          <div class="steps">
+            <div class="step highlight-step"><span class="step-icon-wrap"><img src="freecash.png" alt="Freecash"></span><div class="step-copy"><h3>1. Sign up &amp; select 21+</h3><p>Create your free account. When prompted for your age, <strong>you must choose the 21+ option (shown as &ldquo;21 &ndash; 29&rdquo; in the app)</strong> to qualify for the Vinted rewards catalog.</p><div class="method-chips"><span class="method-chip"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/apple.svg" alt="" aria-hidden="true">Apple ID</span><span class="method-chip"><img src="https://developers.google.com/identity/images/g-logo.png" alt="" aria-hidden="true">Google</span><span class="method-chip">âœ‰ Email</span></div><span class="step-tip warning">âš ï¸ Must choose 21â€“29 on signup screen to qualify</span></div><span class="step-number">1</span></div>
+            
+
+
+            <div class="step"><span class="step-icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M10 18.5h4"/></svg></span><div class="step-copy"><h3>2. Install apps &amp; do at least 1 deal</h3><p>Choose an eligible game or app and complete its tasks. <strong>Completing at least 1 deal</strong> is required to activate your reward, and 1â€“4 apps gets you to your goal.</p><span class="step-tip">âš¡ At least 1 completed deal required to qualify</span></div><span class="step-number">2</span></div>
+            <div class="step"><span class="step-icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 10h19M6 15.5h4"/></svg></span><div class="step-copy"><h3>3. Use your earnings for Vinted</h3><p>After deal verification, cash out through PayPal, bank transfer, or gift cards and spend it on your Vinted haul.</p><span class="step-tip">ðŸ’¸ <span id="picked-tip-amount">Â£500</span> goal ready after deal completion</span></div><span class="step-number">3</span></div>
+          </div>
+          <button class="featured-offer" id="featured-cta" type="button"><img src="freecash.png" alt=""><span class="featured-offer-copy"><span>YOUR NEXT STEP</span><strong>Sign Up &amp; Select 21+ (21â€“29)</strong><small>Select 21â€“29 during signup and complete at least 1 app deal.</small></span><span class="featured-offer-arrow" aria-hidden="true">â€º</span></button>
+          <div class="verify"><strong>The important bit</strong><p>You must select 21+ (choose <strong>21 â€“ 29</strong> on the signup screen) and complete at least 1 sponsor app deal to qualify for the Vinted rewards option. Rewards unlock based on sponsor offer tracking and completion.</p></div>
+          <div class="trust-strip"><div><strong>21+</strong><span>Required age</span></div><div><strong>1 deal</strong><span>Minimum</span></div><div><strong>Â£0</strong><span>To join</span></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="community">
+      <h2>What our community says</h2><p class="comments-note">Illustrative comments about Freecash and Vinted.</p>
+      <div class="tt-comments">
+      <div class="tt-comments-header">
+        <span class="tt-comments-title">Comments</span>
+        <span class="tt-comments-count">28 threads</span>
+      </div>
+
+      <!-- 1. skepticism â†’ proof -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#e44d26">J</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">leah.fits</div>
+            <div class="tt-text">nah why did this genuinely work ðŸ˜­ finished an app offer on Freecash and now I can put the earnings towards my Vinted basket</div>
+            <img class="tt-proof-img" src="comment-images/comment-01.jpg" alt="">
+            <div class="tt-meta"><span class="tt-time">3d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 3.2k</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#7c3aed">M</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">mia_plays22</div>
+                  <div class="tt-text">how long did urs take?? im halfway through my first app offer rn</div>
+                  <div class="tt-meta"><span class="tt-time">3d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 89</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#e44d26">J</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">leah.fits</div>
+                  <div class="tt-text">like 2 hours? did the app tasks on the bus lol</div>
+                  <div class="tt-meta"><span class="tt-time">3d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 203</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 2. skepticism â†’ tried it -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#0891b2">L</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">noa.wardrobe</div>
+            <div class="tt-text">was calling this fake last week and now my Freecash balance is going towards my Vinted haul ðŸ’€</div>
+            <img class="tt-proof-img" src="comment-images/comment-02.jpg" alt="">
+            <div class="tt-meta"><span class="tt-time">3d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 2.1k</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#dc2626">K</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">kxng_builds</div>
+                  <div class="tt-text">same energy lol took me ages to actually try it</div>
+                  <div class="tt-meta"><span class="tt-time">3d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 67</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#0891b2">L</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">noa.wardrobe</div>
+                  <div class="tt-text">fr the scepticism is real until the app offer tracks</div>
+                  <div class="tt-meta"><span class="tt-time">3d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 312</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 3. skeptic single -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#f59e0b">N</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">noobmaster_69</div>
+            <div class="tt-text">my mate found a Â£19.99 jumper on Vinted ðŸ˜­ just started my Freecash offer</div>
+            <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 743</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 4. timing question -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#16a34a">S</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">soph.gaming</div>
+            <div class="tt-text">how long after the app task does it show on Freecash? mines been pending since yesterday</div>
+            <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 456</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 3 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#db2777">A</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">abby.irl</div>
+                  <div class="tt-text">mine took about 4 hours after the app task tracked</div>
+                  <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 78</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#ea580c">R</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">rx_buildz</div>
+                  <div class="tt-text">same day for me. finished the app offer at lunch and checked Freecash by tea time</div>
+                  <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 234</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#16a34a">S</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">soph.gaming</div>
+                  <div class="tt-text">UPDATE my app offer tracked ðŸ˜­ðŸ˜­ that coat and top are back on my Vinted list</div>
+                  <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 489</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 5. timing single -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#6366f1">T</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">tay_gamess</div>
+            <div class="tt-text">did the app task on my lunch break and went straight back to my saved jeans lol</div>
+            <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 612</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 6. timing with reply -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#0d9488">W</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">willgamingyt</div>
+            <div class="tt-text">quick q: is this Vinted credit or Freecash earnings?</div>
+            <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 287</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 1 reply</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#8b5cf6">D</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">dani.rails</div>
+                  <div class="tt-text">Freecash earnings. I cashed out and used mine for my Vinted basket once the app offer was approved</div>
+                  <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 156</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 7. which games -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#0369a1">C</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">charliebuilds</div>
+            <div class="tt-text">which app offer did everyone do? i want one with clear steps</div>
+            <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 534</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 3 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#e44d26">J</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">leah.fits</div>
+                  <div class="tt-text">looked through the app offers and picked one where i understood every task</div>
+                  <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 345</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#db2777">A</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">abby.irl</div>
+                  <div class="tt-text">reading the offer instructions is slept on fr. saved me missing a step</div>
+                  <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 178</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#0369a1">C</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">charliebuilds</div>
+                  <div class="tt-text">going with one app offer then cheers ðŸ™Œ</div>
+                  <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 45</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 8. games advice single -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#b91c1c">E</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">ellie.plays</div>
+            <div class="tt-text">one of the app tasks tracked way faster than I expected, literally one session</div>
+            <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 398</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 9. games with img reply -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#ca8a04">H</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">harryxxgaming</div>
+            <div class="tt-text">for anyone wondering: yes u need to finish the app offer, not just download the app</div>
+            <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 1.9k</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#059669">G</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">gemma.irl</div>
+                  <div class="tt-text">^ this. i just installed an app and wondered why nothing was showing ðŸ˜‚ had to do the tasks</div>
+                  <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 145</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#ca8a04">H</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">harryxxgaming</div>
+                  <div class="tt-text">exactly lol finish what the Freecash offer actually says</div>
+                  <img class="tt-proof-img" src="comment-images/comment-03.jpg" alt="">
+                  <div class="tt-meta"><span class="tt-time">1d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 267</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 10. celebration -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#9333ea">F</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">freya_cash</div>
+            <div class="tt-text">MY APP OFFER GOT APPROVED ðŸ˜­ðŸ˜­ time to check my Vinted favourites</div>
+            <div class="tt-meta"><span class="tt-time">23h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 2.8k</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#d946ef">P</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">phoebe_plays</div>
+                  <div class="tt-text">brb checking mine after seeing this ðŸ˜‚</div>
+                  <div class="tt-meta"><span class="tt-time">23h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 89</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#9333ea">F</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">freya_cash</div>
+                  <div class="tt-text">did urs get approved too??</div>
+                  <div class="tt-meta"><span class="tt-time">22h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 34</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 11. proof with img -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#4f46e5">O</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">oli_master99</div>
+            <div class="tt-text">showing my group chat this thread rn like SEE i told you lot about Freecash</div>
+            <img class="tt-proof-img" src="comment-images/comment-04.jpg" alt="">
+            <div class="tt-meta"><span class="tt-time">23h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 1.4k</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 1 reply</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#be185d">I</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">izzy.builds</div>
+                  <div class="tt-text">haha the saved Vinted lists are coming out now innit</div>
+                  <div class="tt-meta"><span class="tt-time">22h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 98</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 12. celebration single -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#0284c7">Z</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">zack_cash</div>
+            <div class="tt-text">genuinely emotional over finding that coat on Vinted again ðŸ˜­ app offer first, haul later</div>
+            <div class="tt-meta"><span class="tt-time">18h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 876</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 13. telling friends -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#dc2626">K</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">kxng_builds</div>
+            <div class="tt-text">sent this to the groupchat and now everyones comparing Vinted finds ðŸ’€</div>
+            <div class="tt-meta"><span class="tt-time">18h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 1.1k</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#7c3aed">M</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">mia_plays22</div>
+                  <div class="tt-text">same here lol we've all got different wishlists ðŸ˜‚</div>
+                  <div class="tt-meta"><span class="tt-time">18h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 234</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#dc2626">K</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">kxng_builds</div>
+                  <div class="tt-text">3 of them already chose app offers, I'm still reading the terms ðŸ˜‚</div>
+                  <div class="tt-meta"><span class="tt-time">14h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 412</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 14. told family -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#ea580c">R</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">rx_buildz</div>
+            <div class="tt-text">my little sister saw me looking at Vinted and asked about Freecash, but she's under 18</div>
+            <div class="tt-meta"><span class="tt-time">14h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 956</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 15. family with img reply -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#059669">G</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">gemma.irl</div>
+            <div class="tt-text">yeah this route is 18+; tell her to wait and use her real age</div>
+            <div class="tt-meta"><span class="tt-time">14h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 567</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 1 reply</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#6366f1">T</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">tay_gamess</div>
+                  <div class="tt-text">my mum asked what the app offer was because I was excited over my phone ðŸ˜­</div>
+                  <div class="tt-meta"><span class="tt-time">14h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 321</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 16. spent the money -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#d946ef">P</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">phoebe_plays</div>
+            <div class="tt-text">first thing I'm looking for is those trainers ðŸ’€ been watching that Vinted listing for weeks</div>
+            <div class="tt-meta"><span class="tt-time">8h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 1.6k</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#b91c1c">E</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">ellie.plays</div>
+                  <div class="tt-text">TRAINERS omg ur so lucky</div>
+                  <div class="tt-meta"><span class="tt-time">8h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 156</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#d946ef">P</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">phoebe_plays</div>
+                  <div class="tt-text">exactly!! it was still in my favourites</div>
+                  <div class="tt-meta"><span class="tt-time">7h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 89</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 17. spending single -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#8b5cf6">D</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">dani.rails</div>
+            <div class="tt-text">putting my Freecash earnings towards a dress and maybe the rest of my haul, this is actually mad</div>
+            <div class="tt-meta"><span class="tt-time">8h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 723</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 18. spending with img -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#be185d">I</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">izzy.builds</div>
+            <div class="tt-text">just found my mate's clear-out on Vinted ðŸ˜­ trying one app offer for it now</div>
+            <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 445</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#0284c7">Z</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">zack_cash</div>
+                  <div class="tt-text">using earnings for a haul is so worth looking into, good shout</div>
+                  <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 56</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#be185d">I</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">izzy.builds</div>
+                  <div class="tt-text">legit the whole wishlist ðŸ˜‚</div>
+                  <img class="tt-proof-img" src="comment-images/comment-05.jpg" alt="">
+                  <div class="tt-meta"><span class="tt-time">4h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 178</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 19. comparison to buying -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#ea580c">R</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">rx_buildz</div>
+            <div class="tt-text">bro i been trying to afford a Vinted haul for ages and ur telling me i can start with 1 app offer ðŸ’€</div>
+            <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 2.3k</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#f59e0b">N</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">noobmaster_69</div>
+            <div class="tt-text">i counted the steps too ðŸ˜­ gotta actually finish the app tasks though</div>
+                  <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 289</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#ea580c">R</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">rx_buildz</div>
+                  <div class="tt-text">my dad is gonna be happy i stopped asking him to pay for the basket lmao</div>
+                  <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 445</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 20. comparison single -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#0d9488">W</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">willgamingyt</div>
+            <div class="tt-text">i used to sit on Vinted with a full basket and no money. Freecash earnings towards it is the bit I wanted ðŸ˜‚</div>
+            <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 678</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 21. comparison with img reply -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#0369a1">C</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">charliebuilds</div>
+            <div class="tt-text">the fact i can use my earnings for the actual basket total, not random points, mad</div>
+            <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 345</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 1 reply</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#ca8a04">H</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">harryxxgaming</div>
+                  <div class="tt-text">putting it towards a haul is what sold me, none of that direct Vinted credit confusion</div>
+                  <img class="tt-proof-img" src="comment-images/comment-06.jpg" alt="">
+                  <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 198</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 22. practical: mobile -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#b91c1c">E</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">ellie.plays</div>
+            <div class="tt-text">does this work on iphone? or is it android only</div>
+            <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 234</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#16a34a">S</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">soph.gaming</div>
+                  <div class="tt-text">check the app offer first â€” some are device specific</div>
+                  <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 123</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#9333ea">F</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">freya_cash</div>
+                  <div class="tt-text">android here, found eligible offers. just read the requirements</div>
+                  <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 87</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 23. practical: uk -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#4f46e5">O</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">oli_master99</div>
+            <div class="tt-text">is this uk only? my cousin in australia was asking</div>
+            <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 201</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 24. practical: age -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#db2777">A</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">abby.irl</div>
+            <div class="tt-text">do u need to be a certain age for this? asking for my younger sister</div>
+            <div class="tt-meta"><span class="tt-time">47m ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 178</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 1 reply</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#ca8a04">H</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">harryxxgaming</div>
+                  <div class="tt-text">yep 18+ for this route, and you have to select your real age</div>
+                  <div class="tt-meta"><span class="tt-time">45m ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 56</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 25. update thread -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#7c3aed">M</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">mia_plays22</div>
+            <div class="tt-text">update: finished the app task yesterday but it's still pendingâ€¦ will update again</div>
+            <div class="tt-meta"><span class="tt-time">14h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 567</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#e44d26">J</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">leah.fits</div>
+                  <div class="tt-text">give it a bit, mine took overnight to track</div>
+                  <div class="tt-meta"><span class="tt-time">14h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 78</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#7c3aed">M</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">mia_plays22</div>
+                  <div class="tt-text">UPDATE 2: IT TRACKED ðŸ˜­ðŸ˜­ now I'm eyeing my Vinted haul again</div>
+                  <img class="tt-proof-img" src="comment-images/comment-07.jpg" alt="">
+                  <div class="tt-meta"><span class="tt-time">8h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 456</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 26. update with img -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#059669">G</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">gemma.irl</div>
+            <div class="tt-text">when the Freecash app offer actually got approved and I could plan my Vinted basket ðŸ˜­ðŸ˜­</div>
+            <img class="tt-proof-img" src="comment-images/comment-08.jpg" alt="">
+            <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 1.3k</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#0891b2">L</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">noa.wardrobe</div>
+                  <div class="tt-text">this was me fr, woke the whole house up checking the offer status</div>
+                  <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 123</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#059669">G</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">gemma.irl</div>
+                  <div class="tt-text">the disbelief lasted until the status changed ðŸ˜‚</div>
+                  <div class="tt-meta"><span class="tt-time">4h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 234</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 27. update with img reply -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#6366f1">T</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">tay_gamess</div>
+            <div class="tt-text">day 2 update: my earnings are still there lol was half expecting them to disappear</div>
+            <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 445</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 1 reply</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#dc2626">K</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">kxng_builds</div>
+                  <div class="tt-text">lmao same i keep opening Freecash to check ðŸ˜‚</div>
+                  <img class="tt-proof-img" src="comment-images/comment-09.jpg" alt="">
+                  <div class="tt-meta"><span class="tt-time">2h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 198</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tt-divider"></div>
+
+      <!-- 28. someone new starting -->
+      <div class="tt-thread">
+        <div class="tt-msg">
+          <div class="tt-pfp" style="background:#d946ef">P</div>
+          <div class="tt-msg-body">
+            <div class="tt-user">phoebe_plays</div>
+            <div class="tt-text">right starting an app offer rn after reading this entire comment section, wish me luck ðŸ¤ž</div>
+            <div class="tt-meta"><span class="tt-time">47m ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 312</span></div>
+            <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 3 replies</button>
+            <div class="tt-replies">
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#e44d26">J</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">leah.fits</div>
+                  <div class="tt-text">read the app instructions first trust me</div>
+                  <div class="tt-meta"><span class="tt-time">43m ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 67</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#0891b2">L</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">noa.wardrobe</div>
+                  <div class="tt-text">good luck!! come back and update us ðŸ˜­</div>
+                  <div class="tt-meta"><span class="tt-time">40m ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 45</span></div>
+                </div>
+              </div>
+              <div class="tt-msg reply">
+                <div class="tt-pfp" style="background:#16a34a">S</div>
+                <div class="tt-msg-body">
+                  <div class="tt-user">soph.gaming</div>
+                  <div class="tt-text">one of us one of us ðŸ˜‚ ull be back checking your Vinted favourites</div>
+                  <img class="tt-proof-img" src="comment-images/comment-10.jpg" alt="">
+                  <div class="tt-meta"><span class="tt-time">35m ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 189</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    </section>
+
+    <section class="community" aria-label="Common questions"><h2>Good to know</h2><div class="faq"><h3>Is this Vinted credit?</h3><p>No. Freecash pays for eligible offers. You can choose to use your earnings for Vinted purchases.</p></div><div class="faq"><h3>Do I need to install an app?</h3><p>Yes. Choose at least 1 app offer on Freecash and complete the requirements shown there.</p></div><div class="faq"><h3>Who qualifies for Vinted rewards?</h3><p>You must select 21+ (choose <strong>21 â€“ 29</strong> on Freecash) during signup and complete at least 1 sponsor app deal.</p></div></section>
+  </main>
+  <button class="cta" id="cta" type="button" hidden>Install Freecash &amp; Get Started</button>
+  
+    <div class="crucial-modal" id="crucial-modal" role="dialog" aria-modal="true" aria-labelledby="modal-crucial-title" hidden>
+    <div class="crucial-modal-card">
+      <button class="modal-close-btn" id="modal-close-btn" type="button" aria-label="Close">âœ•</button>
+      <span class="crucial-badge">Crucial Step</span>
+      <h3 id="modal-crucial-title">Select &ldquo;21 &ndash; 29&rdquo; on Freecash</h3>
+      <p class="crucial-modal-sub">When this screen appears during signup, tap the <strong>21 &ndash; 29</strong> option to qualify for Vinted rewards.</p>
+      <div class="modal-phone-wrap">
+        <img src="freecash-age.png" alt="Select 21-29 on Freecash signup" class="modal-phone-img">
+        <div class="modal-age-highlight" aria-hidden="true">
+          <span class="modal-highlight-tag">TAP 21 &ndash; 29 HERE</span>
+        </div>
+      </div>
+      <div class="modal-callout">
+        <span>ðŸ‘‰ Must select <strong>21 &ndash; 29</strong> to qualify</span>
+      </div>
+      <button class="modal-continue-btn" id="modal-continue-btn" type="button">Got It â€” Open Freecash <span aria-hidden="true">â†’</span></button>
+    </div>
+  </div>
+  <footer>Independent Freecash referral page. Not affiliated with or endorsed by Vinted or Freecash. Vinted is a trademark of Vinted, UAB. Offer availability, tracking and earnings vary. The countdown shows this page session; it does not hold a payout. Referral links may compensate this site. Comments are illustrative.</footer>
+  <script>
+    const questions=[
+      {
+        title:'How would you use your Vinted reward?',
+        sub:'Tell us what you would put your Freecash earnings towards.',
+        options:['Refresh my wardrobe','Find a designer piece','Shop for the kids','Pick up home finds','Save it for later']
+      },
+      {
+        title:'Can you install 1â€“4 sponsor apps?',
+        sub:'This is what unlocks your reward.',
+        context:'Sponsors fund your reward. Deals are free mobile app or game installs on Freecash, and rewards unlock after each app task is completed.',
+        recommended:0,
+        options:["Yes, I'll install my apps today",'I can install them this week','I need to read the steps first']
+      },
+      {
+        title:'What payout would you like to work towards?',
+        sub:'Select your reward goal based on estimated app deals.',
+        options:['Â£150 (~1 app install)','Â£250 (~2 app installs)','Â£350 (~3 app installs)','Â£500 (~4 app installs)']
+      }
+    ];
+    let questionIndex=0;const answers=[];const cta=document.getElementById('cta');let reservationEndsAt=0;let reservationTimer;
+    function updateReservation(){const remaining=Math.max(0,Math.ceil((reservationEndsAt-Date.now())/1000));document.getElementById('reserve-time').textContent=`${Math.floor(remaining/60)}:${String(remaining%60).padStart(2,'0')}`;document.getElementById('reserve-fill').style.width=`${remaining/600*100}%`;if(!remaining)clearInterval(reservationTimer)}
+    function startReservation(){reservationEndsAt=Date.now()+600000;updateReservation();reservationTimer=setInterval(updateReservation,1000)}
+    function renderQuestion(){
+      const q=questions[questionIndex];
+      document.getElementById('quiz-count').textContent=`Question ${questionIndex+1} of ${questions.length}`;
+      const pct=Math.round((questionIndex+1)/questions.length*100);
+      document.getElementById('quiz-percent').textContent=`${pct}%`;
+      document.getElementById('progress-fill').style.width=`${pct}%`;
+      document.getElementById('quiz-title').textContent=q.title;
+      document.getElementById('quiz-sub').textContent=q.sub;
+      const context=document.getElementById('quiz-context');
+      if(context){
+        context.textContent=q.context||'';
+        context.hidden=!q.context;
+      }
+      const options=document.getElementById('options');
+      options.replaceChildren();
+      q.options.forEach((option,index)=>{
+        const button=document.createElement('button');
+        button.className='option';
+        button.type='button';
+        button.innerHTML='<span class="option-content"><span class="radio" aria-hidden="true"></span><span class="option-text"></span></span><span class="arrow" aria-hidden="true">â€º</span>';
+        button.querySelector('.option-text').textContent=option;
+        if(q.recommended===index){
+          const badge=document.createElement('span');
+          badge.className='option-badge';
+          badge.textContent='Recommended';
+          button.querySelector('.option-text').append(badge);
+        }
+        button.addEventListener('click',()=>answer(option));
+        options.append(button);
+      });
+    }
+    function answer(choice){
+      answers[questionIndex]=choice;
+      if(questionIndex<questions.length-1){
+        questionIndex++;
+        renderQuestion();
+        return;
+      }
+      const amountMatch=(answers[2]||'Â£500').match(/Â£\d+/);
+      const pickedAmount=amountMatch?amountMatch[0]:'Â£500';
+      const heroEl=document.getElementById('picked-hero');
+      if(heroEl)heroEl.textContent=pickedAmount;
+      const amountEl=document.getElementById('picked-amount');
+      if(amountEl)amountEl.textContent=pickedAmount;
+      const badgeEl=document.getElementById('picked-badge');
+      if(badgeEl)badgeEl.textContent=pickedAmount;
+      const tipEl=document.getElementById('picked-tip-amount');
+      if(tipEl)tipEl.textContent=pickedAmount;
+      const haulEl=document.getElementById('picked-haul-title');
+      if(haulEl)haulEl.textContent=`Your haul (${pickedAmount})`;
+      const resultEcho=document.getElementById('result-echo');
+      if(resultEcho){
+        const use=answers[0]?answers[0].toLowerCase():'your Vinted finds';
+        resultEcho.textContent=`You selected ${pickedAmount} for ${use}. Select 21â€“29 on Freecash and complete 1+ deals to unlock.`;
+      }
+      cta.innerHTML=`Claim My ${pickedAmount} Goal <span aria-hidden="true">â†’</span>`;
+      document.getElementById('quiz-screen').hidden=true;
+      document.getElementById('final-screen').hidden=false;
+      document.body.classList.add('final-state');
+      cta.hidden=false;
+      startReservation();
+      window.scrollTo(0,0);
+    }
+    function openFreecash(){var q=window.location.search?window.location.search.replace(/^\?/,'&'):'';window.location.href='https://untapped.go2cloud.org/aff_c?offer_id=81&aff_id=1038'+q}
+    const crucialModal=document.getElementById('crucial-modal');
+    const modalCloseBtn=document.getElementById('modal-close-btn');
+    const modalContinueBtn=document.getElementById('modal-continue-btn');
+    function showModal(){crucialModal.hidden=false;crucialModal.classList.add('open');modalCloseBtn.focus()}
+    function hideModal(){crucialModal.classList.remove('open');crucialModal.hidden=true}
+    cta.addEventListener('click',showModal);
+    document.getElementById('featured-cta').addEventListener('click',showModal);
+    modalCloseBtn.addEventListener('click',hideModal);
+    modalContinueBtn.addEventListener('click',openFreecash);
+    crucialModal.addEventListener('click',e=>{if(e.target===crucialModal)hideModal()});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!crucialModal.hidden)hideModal()});
+    renderQuestion();
+  </script>
+</body>
+</html>
