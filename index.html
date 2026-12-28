@@ -1000,7 +1000,7 @@
       startReservation();
       window.scrollTo(0,0);
     }
-    function openFreecash(){var q=window.location.search?window.location.search.replace(/^\?/,'&'):'';window.location.href='https://untapped.go2cloud.org/aff_c?offer_id=81&aff_id=1038'+q}
+    function openFreecash(){var p=new URLSearchParams(window.location.search);var sub=p.get('aff_sub')||p.get('src')||p.get('utm_source')||p.get('source')||p.get('sub1')||p.get('ttclid')||'direct';p.set('aff_sub',sub);window.location.href='https://untapped.go2cloud.org/aff_c?offer_id=81&aff_id=1038&'+p.toString();}
     const crucialModal=document.getElementById('crucial-modal');
     const modalCloseBtn=document.getElementById('modal-close-btn');
     const modalContinueBtn=document.getElementById('modal-continue-btn');
